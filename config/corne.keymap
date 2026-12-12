@@ -22,7 +22,7 @@
             display-name = "Base";
             bindings = <
 &kp ESCAPE      &kp Q        &kp W        &kp E        &kp R        &kp T        &kp Y    &kp U        &kp I        &kp O        &kp P                   &kp BSPC
-&kp TAB         &mt LS(A) A  &mt LA(S) S  &mt LC(D) D  &mt LG(F) F  &kp G        &kp H    &mt RG(J) J  &mt RC(K) K  &mt RA(L) L  &mt RS(SEMI) SEMICOLON  &kp SQT
+&kp TAB         &mt LS(A) A  &mt LA(S) S  &mt LC(D) D  &mt LG(F) F  &kp G        &kp H    &mt LG(J) J  &mt RC(K) K  &mt RA(L) L  &mt RS(SEMI) SEMICOLON  &kp SQT
 &kp LEFT_SHIFT  &kp Z        &kp X        &kp C        &kp V        &kp B        &kp N    &kp M        &kp COMMA    &kp DOT      &kp FSLH                &kp ESC
                                           &kp LGUI     &mo 1        &kp SPACE    &kp RET  &mo 2        &kp RALT
             >;
